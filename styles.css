@@ -68,6 +68,14 @@ button {
     cursor: pointer;
 }
 
+#numeroSorteado {
+    color: #AEC346;
+    font-size: 48px;
+    font-weight: 700;
+    text-align: center;
+    min-height: 58px;
+}
+
 @media (max-width: 700px) {
     img {
         width: min(480px, 100%);
@@ -91,6 +99,11 @@ button {
         width: 300px;
         font-size: 28px;
     }
+
+    #numeroSorteado {
+        font-size: 42px;
+        min-height: 50px;
+    }
 }
 
 @media (max-width: 600px) {
@@ -112,6 +125,11 @@ button {
         width: 100%;
         max-width: 342px;
         font-size: 26px;
+    }
+
+    #numeroSorteado {
+        font-size: 38px;
+        min-height: 46px;
     }
 }
 
@@ -142,6 +160,11 @@ button {
         height: 50px;
         font-size: 24px;
     }
+
+    #numeroSorteado {
+        font-size: 36px;
+        min-height: 44px;
+    }
 }
 
 @media (max-width: 400px) {
@@ -164,5 +187,10 @@ button {
     button {
         height: 46px;
         font-size: 20px;
+    }
+
+    #numeroSorteado {
+        font-size: 32px;
+        min-height: 38px;
     }
 }
